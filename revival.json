@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "publicId": "cb83ea358ac3",
+  "branch": "revival/javascript/restore/friendly-neighborhood-coding-man-repo-seance-public-restore-cb83ea358ac3",
+  "branchUrl": "https://github.com/friendly-neighborhood-coding-man/repo-seance-revival-archive/tree/revival/javascript/restore/friendly-neighborhood-coding-man-repo-seance-public-restore-cb83ea358ac3",
+  "language": "javascript",
+  "type": "restore",
+  "verdict": "PASS",
+  "verdictSummary": "All 1 baseline failure(s) now pass and no previously passing test broke.",
+  "request": "Restore the repository's own failing tests (1 failing at the pinned commit).",
+  "repository": {
+    "owner": "friendly-neighborhood-coding-man",
+    "name": "repo-seance-public-restore-fixture",
+    "url": "https://github.com/friendly-neighborhood-coding-man/repo-seance-public-restore-fixture",
+    "commit": "ca321f437b33c13d4f5df00ea1d3d5b869e7eb8a"
+  },
+  "license": "MIT",
+  "revivedAt": "2026-12-04T21:17:39.905Z",
+  "attribution": {
+    "kind": "anonymous"
+  },
+  "engine": "caffeine-edition",
+  "verdictReasons": [
+    "All 1 baseline failure(s) now pass and no previously passing test broke."
+  ],
+  "changedFiles": [
+    "src/slug.js"
+  ],
+  "verification": {
+    "command": "npm test",
+    "toolchainImage": "node:24-alpine",
+    "before": {
+      "ran": true,
+      "command": "npm test",
+      "exitCode": 1,
+      "timedOut": false,
+      "passed": 2,
+      "failed": 1,
+      "passedTests": [
+        "preserves normalized slug",
+        "preserves empty input"
+      ],
+      "failedTests": [
+        "trims before joining words"
+      ]
+    },
+    "after": {
+      "ran": true,
+      "command": "npm test",
+      "exitCode": 0,
+      "timedOut": false,
+      "passed": 3,
+      "failed": 0,
+      "passedTests": [
+        "trims before joining words",
+        "preserves normalized slug",
+        "preserves empty input"
+      ],
+      "failedTests": []
+    },
+    "fixed": [
+      "trims before joining words"
+    ],
+    "stillFailing": [],
+    "regressions": [],
+    "checks": []
+  },
+  "limitations": [
+    "The executor was Caffeine Inference (tool-less proposal bridge), not Kiro. This result does not demonstrate a live Kiro repair.",
+    "The result is the change as a patch against the pinned commit. The original repository was not modified, and no pull request was opened.",
+    "Restore is verified with the repository's own tests in Repo Séance's pinned toolchain; tests the repository does not have were not run.",
+    "The change was proposed by Caffeine Inference through Repo Séance (Caffeine Edition) and verified in an isolated Docker sandbox."
+  ],
+  "licenseObligations": [
+    "Include the copyright notice and the permission notice (the original LICENSE file, verbatim)."
+  ],
+  "patchSha256": "68e7a4523caa0eb0f7f1b46f2967c4647a224b26998fb07fb84a9ef72a352d89"
+}

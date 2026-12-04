@@ -1,0 +1,15 @@
+{
+  "ran": true,
+  "command": "npm test",
+  "exitCode": 1,
+  "timedOut": false,
+  "passed": 2,
+  "failed": 1,
+  "passedTests": [
+    "preserves normalized slug",
+    "preserves empty input"
+  ],
+  "failedTests": [
+    "trims before joining words"
+  ]
+}
