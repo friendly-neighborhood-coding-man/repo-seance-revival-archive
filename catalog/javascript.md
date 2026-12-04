@@ -8,6 +8,8 @@
 
 Revivals of JavaScript repositories, newest first.
 
-0 revival(s).
+1 revival(s).
 
-_No published revivals yet._
+| Date | Repository | Language | Type | Verdict | Request | License | By | Result |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-04 | [friendly-neighborhood-coding-man/repo-seance-public-restore-fixture](https://github.com/friendly-neighborhood-coding-man/repo-seance-public-restore-fixture) | JavaScript | Restore | **PASS** | Restore the repository's own failing tests \(1 failing at the pinned commit\). | MIT | Anonymous | [branch](https://github.com/friendly-neighborhood-coding-man/repo-seance-revival-archive/tree/revival/javascript/restore/friendly-neighborhood-coding-man-repo-seance-public-restore-cb83ea358ac3) |

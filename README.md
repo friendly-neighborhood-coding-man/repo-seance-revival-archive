@@ -13,19 +13,21 @@ Each revival branch holds the original repository URL and pinned commit, the ori
 **Verdict:** [PASS](catalog/verdict-pass.md) · [PARTIAL](catalog/verdict-partial.md) · [FAIL](catalog/verdict-fail.md) · [Other](catalog/verdict-other.md)  
 **Repository:** [By owner and name](catalog/repositories.md) · [By date](catalog/all.md)
 
-## Latest revivals (0 in all)
+## Latest revivals (1 in all)
 
-_No published revivals yet._
+| Date | Repository | Language | Type | Verdict | Request | License | By | Result |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-04 | [friendly-neighborhood-coding-man/repo-seance-public-restore-fixture](https://github.com/friendly-neighborhood-coding-man/repo-seance-public-restore-fixture) | JavaScript | Restore | **PASS** | Restore the repository's own failing tests \(1 failing at the pinned commit\). | MIT | Anonymous | [branch](https://github.com/friendly-neighborhood-coding-man/repo-seance-revival-archive/tree/revival/javascript/restore/friendly-neighborhood-coding-man-repo-seance-public-restore-cb83ea358ac3) |
 
 ## Browse
 
-- [JavaScript](catalog/javascript.md): 0
+- [JavaScript](catalog/javascript.md): 1
 - [TypeScript](catalog/typescript.md): 0
 - [Python](catalog/python.md): 0
-- [Restore](catalog/restore.md): 0
+- [Restore](catalog/restore.md): 1
 - [Intent-First Reforge](catalog/intent-first.md): 0
 - [Standard Reforge](catalog/standard-reforge.md): 0
-- [PASS](catalog/verdict-pass.md): 0
+- [PASS](catalog/verdict-pass.md): 1
 - [PARTIAL](catalog/verdict-partial.md): 0
 - [FAIL](catalog/verdict-fail.md): 0
 - [Other verdicts](catalog/verdict-other.md): 0

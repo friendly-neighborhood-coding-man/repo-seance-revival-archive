@@ -1,8 +1,30 @@
 {
   "schemaVersion": 1,
   "archive": "friendly-neighborhood-coding-man/repo-seance-revival-archive",
-  "updatedAt": "2026-11-25T13:53:41.344Z",
+  "updatedAt": "2026-12-04T21:17:47.041Z",
   "entries": [
+    {
+      "publicId": "cb83ea358ac3",
+      "branch": "revival/javascript/restore/friendly-neighborhood-coding-man-repo-seance-public-restore-cb83ea358ac3",
+      "branchUrl": "https://github.com/friendly-neighborhood-coding-man/repo-seance-revival-archive/tree/revival/javascript/restore/friendly-neighborhood-coding-man-repo-seance-public-restore-cb83ea358ac3",
+      "language": "javascript",
+      "type": "restore",
+      "verdict": "PASS",
+      "verdictSummary": "All 1 baseline failure(s) now pass and no previously passing test broke.",
+      "request": "Restore the repository's own failing tests (1 failing at the pinned commit).",
+      "repository": {
+        "owner": "friendly-neighborhood-coding-man",
+        "name": "repo-seance-public-restore-fixture",
+        "url": "https://github.com/friendly-neighborhood-coding-man/repo-seance-public-restore-fixture",
+        "commit": "ca321f437b33c13d4f5df00ea1d3d5b869e7eb8a"
+      },
+      "license": "MIT",
+      "revivedAt": "2026-12-04T21:17:39.905Z",
+      "attribution": {
+        "kind": "anonymous"
+      },
+      "engine": "caffeine-edition"
+    },
     {
       "publicId": "933957cd2e7f",
       "branch": "revival/python/intent-first/gcoppeler-xmldictify-933957cd2e7f",
